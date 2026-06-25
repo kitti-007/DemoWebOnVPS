@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ปางขอน คอฟฟี่ — กาแฟอาราบิก้าจากเชียงราย</title>
+  <meta name="description" content="เมล็ดคั่วกาแฟอาราบิก้าคุณภาพจากหมู่บ้านปางขอน อำเภอแม่จัน จังหวัดเชียงราย">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">ปางขอน คอฟฟี่</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">สินค้า</a></li>
+        <li><a href="#story">เรื่องราว</a></li>
+        <li><a href="#origin">แหล่งกำเนิด</a></li>
+        <li><a href="#contact">ติดต่อ</a></li>
+      </ul>
+      <button class="cart-btn" id="cartBtn" aria-label="ตะกร้าสินค้า">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">หมู่บ้านปางขอน · เชียงราย</span>
+        <h1>กาแฟอาราบิก้า<br>จากยอดดอยปางขอน</h1>
+        <p class="hero-desc">
+          เมล็ดคั่วสดจากไร่กาแฟบนความสูงกว่า 1,200 เมตร
+          รสชาตินุ่ม หอมผลไม้ กลิ่นดอกไม้ — ต้นกำเนิดกาแฟไทยระดับโลก
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">เลือกซื้อสินค้า</a>
+          <a href="#story" class="btn btn-outline">เรียนรู้เรื่องราว</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>1,200+</strong>
+            <span>เมตร ระดับความสูง</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>อาราบิก้า</span>
+          </div>
+          <div class="stat">
+            <strong>คัดสรร</strong>
+            <span>คั่วสดทุกอาทิตย์</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">สินค้าแนะนำ</span>
+          <h2>เมล็ดคั่ว &amp; กาแฟพร้อมชง</h2>
+          <p>คัดเกรดพิเศษจากชาวไร่ปางขอน คั่วสดส่งตรงถึงคุณ</p>
+        </div>
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+          <button class="filter-btn" data-filter="beans">เมล็ดคั่ว</button>
+          <button class="filter-btn" data-filter="ground">บดแล้ว</button>
+          <button class="filter-btn" data-filter="drip">ดริป</button>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="story">
+      <div class="container story-grid">
+        <div class="story-image">
+          <div class="story-image-inner">
+            <div class="story-placeholder">
+              <span>🌿</span>
+              <p>ไร่กาแฟบนดอยปางขอน</p>
+            </div>
+          </div>
+        </div>
+        <div class="story-content">
+          <span class="section-label">เรื่องราวของเรา</span>
+          <h2>จากหมู่บ้านเล็กๆ สู่กาแฟระดับโลก</h2>
+          <p>
+            หมู่บ้านปางขอน ตั้งอยู่ในอำเภอแม่จัน จังหวัดเชียงราย
+            เป็นหนึ่งในหมู่บ้านที่ปลูกกาแฟอาราบิก้าได้สำเร็จเป็นแห่งแรกของประเทศไทย
+            บนพื้นที่สูงกว่า 1,200 เมตร เหมาะสมกับการเจริญเติบโตของต้นกาแฟคุณภาพสูง
+          </p>
+          <p>
+            ชาวบ้านปางขอนเริ่มปลูกกาแฟตั้งแต่ปี พ.ศ. 2527 จากโครงการพระราชดำริ
+            วันนี้กาแฟปางขอนได้รับการยอมรับในระดับสากล ด้วยรสชาติที่โดดเด่น
+            — หวานนุ่ม กลิ่นหอมผลไม้รสเบอร์รี่ และดอกไม้
+          </p>
+          <ul class="story-features">
+            <li>
+              <span class="feature-icon">🌱</span>
+              <div>
+                <strong>ปลูกแบบออร์แกนิก</strong>
+                <span>ไม่ใช้สารเคมี ดูแลด้วยมือจากชาวไร่ท้องถิ่น</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon">🔥</span>
+              <div>
+                <strong>คั่วสดทุกสัปดาห์</strong>
+                <span>คั่วหลังรับออเดอร์ เพื่อความสดและกลิ่นหอมสูงสุด</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon">🤝</span>
+              <div>
+                <strong>ซื้อตรงจากชาวไร่</strong>
+                <span>ราคายุติธรรม ส่งเสริมรายได้ชุมชนปางขอน</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="origin">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">แหล่งกำเนิด</span>
+          <h2>ปางขอน แม่จัน เชียงราย</h2>
+        </div>
+        <div class="origin-cards">
+          <div class="origin-card">
+            <div class="origin-icon">🏔️</div>
+            <h3>สภาพภูมิอากาศ</h3>
+            <p>อากาศเย็นตลอดปี หมอกปกคลุมยามเช้า ดินภูเขาสีแดงอุดมสมบูรณ์ เหมาะแก่การปลูกอาราบิก้า</p>
+          </div>
+          <div class="origin-card">
+            <div class="origin-icon">☕</div>
+            <h3>สายพันธุ์อาราบิก้า</h3>
+            <p>ใช้เมล็ดพันธุ์ Catimor และ Typica ผสมผสาน ให้รสชาติสมดุล หวาน เปรี้ยวน้อย กลิ่นหอมซับซ้อน</p>
+          </div>
+          <div class="origin-card">
+            <div class="origin-icon">🌸</div>
+            <h3>โน้ตรสชาติ</h3>
+            <p>กลิ่นดอกไม้ขาว ผลเบอร์รี่ ช็อกโกแลต และถั่ว รสชาตินุ่ม ไม่ขมจัด เหมาะดื่มทั้งเอสเปรสโซ่และดริป</p>
+          </div>
+          <div class="origin-card">
+            <div class="origin-icon">🏆</div>
+            <h3>รางวัลระดับโลก</h3>
+            <p>กาแฟปางขอนเคยได้รับรางวัล Cup of Excellence และเป็นที่รู้จักในวงการกาแฟพิเศษทั่วโลก</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cta">
+      <div class="container cta-box">
+        <h2>ลองชิมกาแฟปางขอนวันนี้</h2>
+        <p>สั่งซื้อออนไลน์ จัดส่งทั่วประเทศ ฟรีค่าจัดส่งเมื่อซื้อครบ 500 บาท</p>
+        <a href="#products" class="btn btn-primary btn-lg">สั่งซื้อเลย</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-icon">☕</span>
+          <span class="logo-text">ปางขอน คอฟฟี่</span>
+        </a>
+        <p>เมล็ดคั่วกาแฟอาราบิก้าจากหมู่บ้านปางขอน อ.เมืองเชียงราย จ.เชียงราย</p>
+      </div>
+      <div class="footer-links">
+        <h4>ลิงก์ด่วน</h4>
+        <ul>
+          <li><a href="#products">สินค้าทั้งหมด</a></li>
+          <li><a href="#story">เรื่องราว</a></li>
+          <li><a href="#origin">แหล่งกำเนิด</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>ติดต่อเรา</h4>
+        <ul>
+          <li>📍 หมู่บ้านปางขอน ต.ปางขอน อ.เมืองเชียงราย จ.เชียงราย 57110</li>
+          <li>📞 084-166-9493</li>
+          <li>✉️ hello@pangkhon.coffee</li>
+          <li>🕐 จันทร์–เสาร์ 09:00–18:00 น.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 ปางขอน คอฟฟี่ — Demo Website</p>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>ตะกร้าสินค้า</h3>
+      <button class="cart-close" id="cartClose" aria-label="ปิดตะกร้า">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">ยังไม่มีสินค้าในตะกร้า</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>รวมทั้งหมด</span>
+        <strong id="cartTotal">฿0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">ชำระเงิน (Demo)</button>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
